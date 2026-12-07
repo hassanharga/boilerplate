@@ -391,6 +391,20 @@ Choose one exercise at a time after the pilot.
 - [Article · Applied LLMs, What We’ve Learned From a Year of Building with LLMs](https://applied-llms.org/). Read the full piece once you finish Week 2.
 - [Article · Hamel Husain, Your AI Product Needs Evals](https://hamel.dev/blog/posts/evals/). Read the full piece before Week 3.
 
+## Paid courses after the workbook
+
+FDE courses appeared in 2025–2026. Quality varies, and there is no official FDE certification: employers screen mainly on production experience and projects you can demonstrate. Finish this workbook first. Pay for a course only for what self-study cannot provide: live practice on customer conversations and an instructor who reviews your work. Ask your employer about a learning budget before paying yourself.
+
+Prices and dates were checked in December 2026. Confirm them on the course page before enrolling.
+
+| Course | Format and price | Fits when | Notes |
+|---|---|---|---|
+| [Product School · Forward Deployed Engineering Certification](https://productschool.com/courses/forward-deployed-engineering-certification) | Live, 3 weeks, six 2-hour sessions, about 20 students. $2,999. Cohorts Jan 23 – Feb 6, 2027 and Feb 25 – Mar 16, 2027. | You want practice on the customer side: diagnosis, embedding in a workflow, security approvals, staged rollout, and handover. | Recommended next step. Requires shipping production code and is not an introduction to LLMs, so take it after the workbook. Ends with a graded practical on an unseen case. |
+| [Product Faculty · Forward-Deployed AI Engineering](https://productfaculty.com/courses/forward-deployed-ai-engineering/) | Live, 4 weeks. Next cohort Mar 8 – Apr 3, 2027. Included in a $5,000/yr fellowship; single-course price not confirmed. | You want the role and customer perspective from a former Palantir FDE. | No coding required, so it is less technical than this workbook. |
+| [Parlance Labs · AI Evals for Engineers & PMs](https://maven.com/parlance-labs) | Live cohort on Maven. Reported at $4,200–$4,500. | Evaluation and error analysis remain your weakest area after Week 3. | Not FDE-specific. Taught by Hamel Husain and Shreya Shankar, whose free material Week 3 already uses. |
+
+Other cohort courses with “Forward Deployed” in the title exist on Maven and elsewhere, including 8–12 month programs. They have not been vetted here. Skip standalone FDE certification exams, which carry little weight with employers.
+
 ## Reusable worksheet
 
 | Field | Record |
